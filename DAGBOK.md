@@ -2,7 +2,7 @@
 ### SJUK
 # 2019-04-25
 ### Vad har jag gjort?
-lagt till pråk i min sinatra app, och försökt dokumentera route:sen.
+lagt till språk i min sinatra app, och försökt dokumentera route:sen.
 ### Vad har jag lärt dig?
 att gems inte alltid funkar som de ska.
 ### Vad förstod jag inte / Vilka frågor har jag inte fått svar på
