@@ -26,9 +26,13 @@ vet ej
 ### Vad vill jag lära mig mer om?
 # 2019-04-29
 ### Vad har jag gjort?
+fixat all dokumentation för Fruit modelen
 ### Vad har jag lärt dig?
+ja
 ### Vad förstod jag inte / Vilka frågor har jag inte fått svar på
+nej
 ### Vad vill jag lära mig mer om?
+nej
 # 2019-04-30
 ### Vad har jag gjort?
 ### Vad har jag lärt dig?
